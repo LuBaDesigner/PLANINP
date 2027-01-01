@@ -1,0 +1,8 @@
+{
+  "name": "PLANINP - DK",
+  "description": "PLANINP - DK: PLANejamento INteligente de Produção da Estamparia DK. Previsão inteligente de carga para 60 dias, cálculo de capacidade por setor e sugestão automática de datas de encaixe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
